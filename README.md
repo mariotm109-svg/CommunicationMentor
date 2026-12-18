@@ -2,7 +2,7 @@
 
 **A Windows-first desktop AI learning companion powered by the Grok API.**
 
-[Watch the Communication Mentor demo video on YouTube](https://youtube.com/shorts/bu2abs5tnvE)
+[Watch the Communication Mentor demo video on YouTube](https://youtube.com/shorts/VbadtV5R3qI?feature=share)
 
 Communication Mentor is a working proof of concept showing how AI tutoring and voice assistance can enhance educational content in a desktop workspace. It explores a future modernization layer for existing browser-based learning systems, without requiring those systems to be rebuilt.
 
@@ -107,7 +107,7 @@ Wait for the Communication Mentor desktop window. The application currently expe
 
 ## Intended application
 
-The prototype targets a broad class of legacy training systems that could benefit from accessible narration, interactive tutoring and voice-assisted input. Any market-size estimate, including a potential **350,000+ learner** audience, remains a planning assumption pending independent validation and is **not** a demonstrated user count.
+The prototype targets a broad class of legacy training systems that could benefit from accessible narration, interactive tutoring and voice-assisted input. Any market-size estimate, including a potential **265,000+ learner** audience, remains a planning assumption pending independent validation and is **not** a demonstrated user count.
 
 ## Status
 
